@@ -64,7 +64,7 @@ MikroTik, проксирование через единый nginx.
 
 - [nginx](https://github.com/Cryvda/nginx-reversese-proxy) — конфигурация reverse proxy
 - [docker](https://github.com/Cryvda/Lab3---k3s-docker/tree/main/docker) — compose-файлы и конфиги контейнеров
-- [k3s]([ссылка](https://github.com/Cryvda/Lab3---k3s-docker/tree/main/k3s)) — манифесты и настройки кластера
+- [k3s](https://github.com/Cryvda/Lab3---k3s-docker/tree/main/k3s) — манифесты и настройки кластера
 
 ## Планы
 
