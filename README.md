@@ -1,4 +1,4 @@
-<img width="2085" height="2460" alt="image" src="https://github.com/user-attachments/assets/06f26612-6560-44d7-a97c-ca92f8cea927" />
+<img width="1890" height="1186" alt="image" src="https://github.com/user-attachments/assets/1ce19fdf-13b5-46e0-b6c5-fbb638eaa5e9" />
 
 
 # Homelab
